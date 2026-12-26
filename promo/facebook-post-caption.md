@@ -16,7 +16,7 @@
 🔒 **خصوصية** — لا إعلانات، لا تتبّع، لا جمع بيانات
 
 📲 **التحميل مباشرة** (APK — ٥٥٫٨ ميجابايت — أندرويد ٧٫٠ وما فوق):
-https://github.com/xosmstfy-hue/QuranApp/releases/latest
+https://xosmstfy-hue.github.io/QuranApp/
 
 🔓 مفتوح المصدر برخصة GPL-3.0، والكود الكامل متاح في المستودع:
 https://github.com/xosmstfy-hue/QuranApp
@@ -33,7 +33,7 @@ https://github.com/xosmstfy-hue/QuranApp
 
 قراءة، استماع، وتدبّر: أكثر من ٥١ ترجمة، ٢١ تلاوة، ١٠ تفاسير، ووضع المصحف — بلا إعلانات ولا تتبّع، ويعمل دون إنترنت.
 
-📲 التحميل: https://github.com/xosmstfy-hue/QuranApp/releases/latest
+📲 التحميل: https://xosmstfy-hue.github.io/QuranApp/
 
 #QuranApp #القرآن_الكريم
 
@@ -55,7 +55,7 @@ A completely free, ad-free and privacy-focused app for reading and reflecting on
 🔒 No ads, no tracking
 
 📲 Download the APK (55.8 MB, Android 7.0+):
-https://github.com/xosmstfy-hue/QuranApp/releases/latest
+https://xosmstfy-hue.github.io/QuranApp/
 
 🔓 Open source under GPL-3.0 — full source code available in the repository.
 
