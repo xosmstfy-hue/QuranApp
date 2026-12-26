@@ -1,1 +1,11 @@
-blank_issues_enabled: false
+blank_issues_enabled: true
+contact_links:
+  - name: ⬇️ تحميل أحدث نسخة APK
+    url: https://xosmstfy-hue.github.io/QuranApp/
+    about: صفحة التحميل الرسمية لهذا المستودع
+  - name: 🔐 الإبلاغ عن ثغرة أمنية (خاص)
+    url: https://github.com/xosmstfy-hue/QuranApp/security/advisories/new
+    about: لا تنشر الثغرات في Issues — استخدم القناة الخاصة
+  - name: 🐞 أخطاء الكود الأصلي
+    url: https://github.com/AlfaazPlus/QuranApp/issues
+    about: لإبلاغ مطوّري المشروع الأصلي

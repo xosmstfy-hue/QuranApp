@@ -1,3 +1,4 @@
+<!-- SPDX-License-Identifier: GPL-3.0-only -->
 > This file was added by an AI agent (OpenHands) on behalf of the repository owner.
 
 # Prebuilt APK / نسخة جاهزة للتثبيت
