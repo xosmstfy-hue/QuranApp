@@ -173,7 +173,7 @@ promo/        مواد النشر: بوستر ونصوص منشورات
 | **النص الكامل** | [`LICENSE`](LICENSE) — النص الرسمي غير المعدّل |
 | **حقوق المصدر** | © Faisal Khan (`faisalcodes`) — [المستودع الأصلي](https://github.com/AlfaazPlus/QuranApp) |
 | **إشعار المصادر والبيانات** | [`NOTICE.md`](NOTICE.md) |
-| **شرح عربي مبسّط** | [`docs/license-ar.md`](docs/license-ar.md) |
+| **شرح عربي مبسّط** | [`docs/license-ar.md`](docs/license-ar.md) — أو [النسخة المنسّقة](https://xosmstfy-hue.github.io/QuranApp/license.html) |
 
 **بإيجاز:** الكود حرّ للاستخدام والدراسة والتعديل والتوزيع — بما في ذلك الاستخدام التجاري — بشرط الإبقاء على إشعارات حقوق النشر، وإتاحة الكود المصدري عند توزيع نسخة معدّلة، وعدم فرض قيود إضافية على المستلمين.
 
