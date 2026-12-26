@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QuranApp — القرآن الكريم بين يديك</title>
+<meta name="description" content="تطبيق أندرويد لقراءة القرآن الكريم والاستماع إليه وتدبّره: بلا إعلانات، بلا تتبّع، ويعمل دون إنترنت. حمّل النسخة الجاهزة (APK).">
+<meta property="og:title" content="QuranApp — القرآن الكريم بين يديك">
+<meta property="og:description" content="قراءة، استماع، وتدبّر: 51 ترجمة، 21 تلاوة، 10 تفاسير — بلا إعلانات ويعمل دون إنترنت.">
+<meta property="og:image" content="assets/01-mushaf.jpg">
+<link rel="icon" href="assets/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;600;800&family=Manrope:wght@600;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --emerald:#0c3a2b; --deep:#05170f; --gold:#e9c46a; --gold-deep:#c99a2e;
+    --ink:#f4f1e6; --muted:rgba(244,241,230,.72);
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{
+    background:
+      radial-gradient(900px 600px at 50% -10%, rgba(46,143,108,.45), transparent 70%),
+      linear-gradient(170deg, var(--emerald), var(--deep) 60%);
+    color:var(--ink); font-family:Cairo,system-ui,sans-serif; line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+  header{
+    position:sticky;top:0;z-index:20;backdrop-filter:blur(12px);
+    background:rgba(5,23,15,.72);border-bottom:1px solid rgba(233,196,106,.18);
+  }
+  .nav{display:flex;align-items:center;justify-content:space-between;padding:12px 24px;max-width:1120px;margin:0 auto}
+  .brand{display:flex;align-items:center;gap:10px;font-family:Manrope,sans-serif;font-weight:800;font-size:22px}
+  .brand img{width:36px;height:36px;border-radius:10px}
+  .brand em{color:var(--gold);font-style:normal}
+  .nav-links{display:flex;gap:22px;font-size:15px;color:var(--muted)}
+  .nav-links a:hover{color:var(--gold)}
+
+  .hero{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center;padding:64px 0 40px}
+  .eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:14px;color:var(--gold);
+    border:1px solid rgba(233,196,106,.4);border-radius:999px;padding:5px 14px;margin-bottom:18px}
+  h1{font-family:Amiri,serif;font-weight:700;font-size:clamp(38px,5vw,64px);line-height:1.25;
+    background:linear-gradient(180deg,#fdf6df,#eccd7c 60%,#c99a2e);
+    -webkit-background-clip:text;background-clip:text;color:transparent}
+  .lead{color:var(--muted);font-size:18px;margin-top:14px;max-width:46ch}
+  .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+  .btn{display:inline-flex;align-items:center;gap:10px;padding:14px 26px;border-radius:14px;
+    font-weight:800;font-size:17px;transition:.18s transform,.18s box-shadow}
+  .btn-primary{background:linear-gradient(135deg,#f7e0a6,#e6c06a 45%,#cfa340);color:#10251b;
+    box-shadow:0 18px 40px rgba(0,0,0,.45)}
+  .btn-primary:hover{transform:translateY(-2px);box-shadow:0 24px 50px rgba(0,0,0,.55)}
+  .btn-ghost{border:1px solid rgba(233,196,106,.45);color:var(--ink);background:rgba(255,255,255,.04)}
+  .btn-ghost:hover{border-color:var(--gold);background:rgba(255,255,255,.08)}
+  .meta{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px;font-size:14px;color:var(--muted)}
+  .meta span{border:1px solid rgba(244,241,230,.14);border-radius:999px;padding:5px 12px;background:rgba(255,255,255,.03)}
+
+  .phone{position:relative;justify-self:center;width:min(320px,80vw)}
+  .phone img{width:100%;border-radius:34px;display:block;
+    box-shadow:0 50px 90px rgba(0,0,0,.65),0 0 0 1px rgba(233,196,106,.35)}
+  .glow{position:absolute;inset:-40px;background:radial-gradient(closest-side,rgba(233,196,106,.22),transparent 72%);z-index:-1;filter:blur(10px)}
+
+  section{padding:56px 0;border-top:1px solid rgba(233,196,106,.12)}
+  h2{font-size:clamp(26px,3vw,36px);font-weight:800;margin-bottom:8px}
+  .sub{color:var(--muted);margin-bottom:32px}
+
+  .shots{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
+  .shots figure{border-radius:20px;overflow:hidden;background:rgba(255,255,255,.04);
+    border:1px solid rgba(233,196,106,.2)}
+  .shots img{width:100%;display:block}
+  .shots figcaption{font-size:13px;text-align:center;padding:8px;color:var(--muted)}
+
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+  .card{background:rgba(255,255,255,.045);border:1px solid rgba(233,196,106,.18);
+    border-radius:18px;padding:22px}
+  .card h3{font-size:18px;margin-bottom:6px}
+  .card p{color:var(--muted);font-size:15px}
+  .card .ico{display:block;margin-bottom:10px}
+  .card .ico svg{width:28px;height:28px;stroke:var(--gold);fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+
+  ol.steps{counter-reset:s;list-style:none;display:grid;gap:14px}
+  ol.steps li{position:relative;padding-right:52px;color:var(--muted)}
+  ol.steps li::before{counter-increment:s;content:counter(s);position:absolute;right:0;top:0;
+    width:34px;height:34px;border-radius:50%;display:grid;place-items:center;
+    background:rgba(233,196,106,.15);color:var(--gold);font-weight:800;border:1px solid rgba(233,196,106,.4)}
+  ol.steps b{color:var(--ink)}
+
+  pre{background:rgba(0,0,0,.45);border:1px solid rgba(233,196,106,.2);border-radius:14px;
+    padding:16px;overflow:auto;font-size:14px;direction:ltr;text-align:left}
+  code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+
+  .cols{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start}
+  .note{font-size:14px;color:var(--muted);margin-top:10px}
+
+  footer{padding:36px 0 48px;border-top:1px solid rgba(233,196,106,.12);color:var(--muted);font-size:14px}
+  .foot{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center}
+
+  @media (max-width:860px){
+    .hero{grid-template-columns:1fr;gap:32px;text-align:center}
+    .lead{margin-inline:auto}
+    .cta,.meta{justify-content:center}
+    .shots{grid-template-columns:repeat(2,1fr)}
+    .shots figure:nth-child(5){display:none}
+    .cols{grid-template-columns:1fr}
+    .nav-links{display:none}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <nav class="nav">
+    <a class="brand" href="#"><img src="assets/icon.png" alt="QuranApp"><span dir="ltr">Quran<em>App</em></span></a>
+    <div class="nav-links">
+      <a href="#screens">لقطات</a>
+      <a href="#features">المميزات</a>
+      <a href="#install">التثبيت</a>
+      <a href="https://github.com/xosmstfy-hue/QuranApp">GitHub</a>
+    </div>
+  </nav>
+</header>
+
+<main class="wrap">
+
+  <div class="hero">
+    <div>
+      <div class="eyebrow"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5Z"/></svg> نسخة أندرويد · مجانية · مفتوحة المصدر</div>
+      <h1>القرآن الكريم بين يديك</h1>
+      <p class="lead">اقرأ واستمع وتدبّر: 51 ترجمة في 25 لغة، 21 تلاوة، 10 تفاسير، وترجمة كلمة بكلمة — بلا إعلانات، بلا تتبّع، ويعمل دون إنترنت.</p>
+      <div class="cta">
+        <a class="btn btn-primary" href="https://github.com/xosmstfy-hue/QuranApp/releases/latest/download/QuranApp-2026.11.16.1-debug.apk"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg> تحميل APK</a>
+        <a class="btn btn-ghost" href="https://github.com/xosmstfy-hue/QuranApp">الكود المصدري</a>
+      </div>
+      <div class="meta">
+        <span>55.8 ميجابايت</span>
+        <span>أندرويد 7.0+</span>
+        <span>الإصدار 2026.11.16.1</span>
+        <span>رخصة GPL-3.0</span>
+      </div>
+    </div>
+    <div class="phone">
+      <div class="glow"></div>
+      <img src="assets/01-mushaf.jpg" alt="وضع المصحف في QuranApp">
+    </div>
+  </div>
+
+  <section id="screens">
+    <h2>لقطات الشاشة</h2>
+    <p class="sub">واجهة عربية أصيلة، الوضع الداكن افتراضيًا، والتركيز على النص القرآني.</p>
+    <div class="shots">
+      <figure><img src="assets/01-mushaf.jpg" alt="وضع المصحف"><figcaption>وضع المصحف</figcaption></figure>
+      <figure><img src="assets/02-translations.jpg" alt="ترجمة كلمة بكلمة"><figcaption>كلمة بكلمة</figcaption></figure>
+      <figure><img src="assets/03-audio.jpg" alt="مشغل صوتي"><figcaption>مشغّل صوتي</figcaption></figure>
+      <figure><img src="assets/04-browse.jpg" alt="تصفح السور"><figcaption>تصفّح السور</figcaption></figure>
+      <figure><img src="assets/05-home.jpg" alt="الشاشة الرئيسية"><figcaption>آية اليوم</figcaption></figure>
+    </div>
+  </section>
+
+  <section id="features">
+    <h2>المميزات</h2>
+    <p class="sub">كل ما تحتاجه لوردك اليومي، دون إعلانات أو حسابات أو تتبّع.</p>
+    <div class="grid">
+      <div class="card"><span class="ico"><svg viewBox="0 0 24 24"><path d="M4 4h9a3 3 0 0 1 3 3v13H7a3 3 0 0 1-3-3z"/><path d="M16 7h4v13h-4"/></svg></span><h3>ترجمات متعددة</h3><p>51 ترجمة في 25 لغة، مع إمكانية عرض أكثر من ترجمة معًا ومعاينة الحواشي في مكانها.</p></div>
+      <div class="card"><span class="ico"><svg viewBox="0 0 24 24"><path d="M12 3a3 3 0 0 0-3 3v5a3 3 0 0 0 6 0V6a3 3 0 0 0-3-3Z"/><path d="M5 11a7 7 0 0 0 14 0"/><path d="M12 18v3"/></svg></span><h3>تلاوات وتفسير صوتي</h3><p>21 تلاوة و17 مسارًا للترجمة الصوتية، بسرعة قابلة للتعديل وتشغيل في الخلفية.</p></div>
+      <div class="card"><span class="ico"><svg viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 3H20v18H6.5A2.5 2.5 0 0 1 4 18.5v-13A2.5 2.5 0 0 1 6.5 3Z"/></svg></span><h3>تفاسير</h3><p>10 تفاسير في 6 لغات، متاحة للتحميل والاستخدام دون اتصال.</p></div>
+      <div class="card"><span class="ico"><svg viewBox="0 0 24 24"><path d="m4 19 5-14 5 14"/><path d="M6.5 13h5"/><path d="m15 19 3-8 3 8"/><path d="M16.4 16h3.2"/></svg></span><h3>كلمة بكلمة</h3><p>معاني الكلمات والنطق الصوتي في 14 لغة لفهم أدقّ.</p></div>
+      <div class="card"><span class="ico"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></span><h3>بحث متقدّم</h3><p>بحث في النص العربي والترجمات، بحث صوتي، واستراتيجيات مطابقة متعددة.</p></div>
+      <div class="card"><span class="ico"><svg viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="10" rx="2.5"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></span><h3>خصوصية كاملة</h3><p>بلا إعلانات، بلا تحليلات، بلا أذونات حساسة، وبلا جمع بيانات.</p></div>
+    </div>
+  </section>
+
+  <section id="install">
+    <div class="cols">
+      <div>
+        <h2>التثبيت</h2>
+        <p class="sub">ثلاث خطوات فقط، دون حساب أو تسجيل.</p>
+        <ol class="steps">
+          <li><b>حمّل الملف</b> من الزر أعلاه أو من صفحة الإصدارات.</li>
+          <li><b>اسمح بالتثبيت</b> من المتصفح أو مدير الملفات عند الطلب.</li>
+          <li><b>افتح الملف</b> واتبع خطوات التثبيت.</li>
+        </ol>
+        <p class="note">هذه نسخة <code>debug</code> موقّعة بمفتاح تطوير؛ إن كانت لديك نسخة موقّعة بمفتاح مختلف فاحفظ مفضّلتك ثم أزل النسخة السابقة قبل التثبيت.</p>
+      </div>
+      <div>
+        <h2>التحقق من الملف</h2>
+        <p class="sub">تأكد من سلامة التنزيل بمطابقة بصمة SHA-256.</p>
+        <pre dir="ltr"><code>sha256sum QuranApp-2026.11.16.1-debug.apk
+
+# expected:
+6596d21ec16ca4fede8bc481cc3a1796371aef0886faa2e76461cd117e375610</code></pre>
+        <p class="note">البصمة نفسها موجودة في ملف <a href="https://github.com/xosmstfy-hue/QuranApp/blob/main/apk/SHA256SUMS.txt"><code>SHA256SUMS.txt</code></a> داخل المستودع.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="foot">
+      <div>QuranApp · رخصة GPL-3.0 · حقوق الكود لمطوّري المشروع الأصليين</div>
+      <div><a href="https://github.com/xosmstfy-hue/QuranApp">المستودع</a> · <a href="https://github.com/xosmstfy-hue/QuranApp/releases">الإصدارات</a></div>
+    </div>
+  </footer>
+
+</main>
+</body>
+</html>
