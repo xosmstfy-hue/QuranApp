@@ -1,0 +1,24 @@
+name: Verify APK
+
+on:
+  push:
+    paths: ["apk/**", "SHA256SUMS.txt", ".github/workflows/verify-apk.yml"]
+  pull_request:
+    paths: ["apk/**", "SHA256SUMS.txt"]
+
+permissions:
+  contents: read
+
+jobs:
+  checksum:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify APK checksum
+        working-directory: apk
+        run: sha256sum -c SHA256SUMS.txt
+      - name: Report size
+        working-directory: apk
+        run: |
+          ls -l *.apk
+          echo "size: $(stat -c %s *.apk) bytes"

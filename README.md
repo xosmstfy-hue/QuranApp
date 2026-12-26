@@ -1,143 +1,171 @@
 <div align="center">
 
-<img src="repo_assets/icon_launcher_round.webp" alt='QuranApp logo' height="140"/>
+<img src="repo_assets/icon_launcher_round.webp" width="110" alt="QuranApp"/>
 
-### QuranApp: Read and Explore
+# QuranApp — القرآن الكريم بين يديك
 
-The QuranApp is an ad-free and privacy-focused mobile application that facilitates reading and exploring the Holy Qur’an on daily basis at any time and place.
+تطبيق أندرويد لقراءة القرآن الكريم والاستماع إليه وتدبّره — بلا إعلانات، بلا تتبّع، ويعمل دون إنترنت.
 
-[![CI](https://github.com/AlfaazPlus/QuranApp/actions/workflows/ci.yml/badge.svg)](https://github.com/AlfaazPlus/QuranApp/actions/workflows/ci.yml)
-[![Version](https://img.shields.io/github/v/release/AlfaazPlus/QuranApp?include_prereleases&sort=semver&color=025e3e&style=flat-square)](https://github.com/AlfaazPlus/QuranApp/releases/latest)
-[![Downloads (QuranApp)](https://img.shields.io/github/downloads/AlfaazPlus/QuranApp/total?logo=github&color=025e3e&style=flat-square)](https://github.com/AlfaazPlus/QuranApp/releases/latest)
-[![License](https://img.shields.io/github/license/AlfaazPlus/QuranApp?color=025e3e&style=flat-square)](https://github.com/AlfaazPlus/QuranApp/blob/master/LICENSE)
+[![Release](https://img.shields.io/github/v/release/xosmstfy-hue/QuranApp?label=release&color=1f7a5a&style=flat-square)](../../releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/xosmstfy-hue/QuranApp/total?label=downloads&color=1f7a5a&style=flat-square)](../../releases)
+[![License](https://img.shields.io/github/license/xosmstfy-hue/QuranApp?label=license&color=1f7a5a&style=flat-square)](LICENSE)
+[![Android](https://img.shields.io/badge/Android-7.0%2B-3ddc84?style=flat-square&logo=android&logoColor=white)](#-التثبيت)
+[![Kotlin](https://img.shields.io/badge/Kotlin-Compose-7f52ff?style=flat-square&logo=kotlin&logoColor=white)](#-البناء-من-المصدر)
 
-<hr />
-
-**Download QuranApp:**
-
-[<img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png"
-alt='Get it on Google Play'
-height="80">](https://play.google.com/store/apps/details?id=com.quranapp.android)
-[<img src="https://gitlab.com/IzzyOnDroid/repo/-/raw/master/assets/IzzyOnDroid.png"
-alt='Get it on IzzyOnDroid'
-height="80">](https://apt.izzysoft.de/fdroid/index/apk/com.quranapp.android)
-[<img src="https://user-images.githubusercontent.com/69304392/148696068-0cfea65d-b18f-4685-82b5-329a330b1c0d.png"
-alt='Get it on GitHub'
-height="80">](https://github.com/alfaazplus/quranapp/releases/latest)
-
-**Join the community:**
-
-[![Discord](repo_assets/widgets/discord.svg)](https://discord.com/invite/vtutnwzxRb)
-[![Matrix](repo_assets/widgets/matrix.svg)](https://matrix.to/#/#quranapp:matrix.org)
-[![Telegram](repo_assets/widgets/telegram.svg)](https://t.me/thequranapp)
-
-**Check out more apps:**
-
-[<img src="https://github.com/AlfaazPlus/SunnahApp/raw/master/app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.webp" alt='SunnahApp logo' height="80"/>](https://github.com/AlfaazPlus/SunnahApp)
-
-**[SunnahApp](https://github.com/AlfaazPlus/SunnahApp)**
+**[⬇️ تحميل النسخة الجاهزة (APK)](../../releases/latest)** &nbsp;·&nbsp; [لقطات الشاشة](#-لقطات-الشاشة) &nbsp;·&nbsp; [المميزات](#-المميزات) &nbsp;·&nbsp; [البناء من المصدر](#-البناء-من-المصدر)
 
 </div>
 
-<hr />
+---
 
-<div align="left">
+## ⬇️ التحميل
+
+| | |
+|---|---|
+| **الملف** | [`QuranApp-2026.11.16.1-debug.apk`](apk/QuranApp-2026.11.16.1-debug.apk) |
+| **الإصدار** | `2026.11.16.1` (نسخة تطوير — debug) |
+| **معرّف الحزمة** | `com.quranapp.android.debug` |
+| **الحجم** | 55.8 ميغابايت (58,514,984 بايت) |
+| **أقل إصدار أندرويد** | 7.0 (API 24) |
+| **المعماريات** | `arm64-v8a` · `armeabi-v7a` · `x86` · `x86_64` |
+| **بصمة SHA-256** | `6596d21ec16ca4fede8bc481cc3a1796371aef0886faa2e76461cd117e375610` |
+
+الرابط الدائم: **<https://github.com/xosmstfy-hue/QuranApp/releases/latest>**
 
 <details>
-<summary>Table of Contents</summary>
+<summary><b>التحقق من سلامة الملف قبل التثبيت</b></summary>
 
-- [Screenshots](#screenshots)
-- Features
-    - [Highlights](#features)
-    - [All features](https://quran.alfaazplus.com/features/)
-- [Custom imports](#custom-imports)
-- [Credits](#credits)
-- Contribute
-    - [Contributing](#contributing)
-    - [Contributors](/CONTRIBUTORS.md)
-- [AI usage](#ai-usage)
-- [Support the project](#support-the-project)
-- [License](/LICENSE)
+```bash
+sha256sum -c SHA256SUMS.txt      # داخل مجلد apk/
+# أو مباشرة:
+sha256sum QuranApp-2026.11.16.1-debug.apk
+```
+
+يجب أن تكون النتيجة مطابقة للبصمة أعلاه. على ويندوز:
+
+```powershell
+Get-FileHash .\QuranApp-2026.11.16.1-debug.apk -Algorithm SHA256
+```
+
 </details>
 
-## Screenshots
+---
 
-<div style="width:100%;">
-      <img src="fastlane/metadata/android/en-US/images/phoneScreenshots/Screenshot_1.png" alt='Screenshot 1' width='24%' />
-      <img src="fastlane/metadata/android/en-US/images/phoneScreenshots/Screenshot_2.png" alt='Screenshot 2' width='24%' />
-      <img src="fastlane/metadata/android/en-US/images/phoneScreenshots/Screenshot_3.png" alt='Screenshot 3' width='24%' />
-      <img src="fastlane/metadata/android/en-US/images/phoneScreenshots/Screenshot_4.png" alt='Screenshot 4' width='24%' />
-</div>
-<div style="width:100%;">
-      <img src="fastlane/metadata/android/en-US/images/phoneScreenshots/Screenshot_5.png" alt='Screenshot 5' width='24%' />
-      <img src="fastlane/metadata/android/en-US/images/phoneScreenshots/Screenshot_6.png" alt='Screenshot 6' width='24%' />
-      <img src="fastlane/metadata/android/en-US/images/phoneScreenshots/Screenshot_7.png" alt='Screenshot 7' width='24%' />
-      <img src="fastlane/metadata/android/en-US/images/phoneScreenshots/Screenshot_8.png" alt='Screenshot 8' width='24%' />
-</div>
+## 📸 لقطات الشاشة
 
-## Features
+<div align="center">
 
-| Salient Features                           |     |
-|--------------------------------------------|-----|
-| 🚫 No Ads or Purchases                     | ✅   |
-| 🛡️ No permission required *               | ✅   |
-| 📙 Multiple Translations and Tafsirs       | ✅   |
-| 🎙️ Multiple Recitations with Translations | ✅   |
-| 🔤 Multiple Quran Fonts                    | ✅   |
-| 📄 Mushaf Mode                             | ✅   |
-| 🎨 Material Colors                         | ✅   |
-| ❤️ Verse Reminder                          | ✅   |
-| ⚡ [Many more...](https://quran.alfaazplus.com/features/)             | ✅   |
+| وضع المصحف | ترجمة كلمة بكلمة | مشغّل صوتي متقدّم |
+|:---:|:---:|:---:|
+| <img src="screenshots/01-mushaf.jpg" width="230"> | <img src="screenshots/02-translations.jpg" width="230"> | <img src="screenshots/03-audio.jpg" width="230"> |
+| قراءة سطرًا بسطر بتنسيق قريب من المصحف | معنى كل كلمة ونطقها | قارئ، سرعة، تكرار، ومتابعة الآية |
 
-<sub>_* Privacy-sensitive permissions such as storage, location, and camera are not required._</sub>
-
-A full overview of the features can be found [here](https://quran.alfaazplus.com/features/).
-
-## Custom imports
-
-You can bring your own translation or tafsir into the app. Turn on **Developer mode** in **Settings → Advanced settings**, then import a JSON file from **Settings → Translations** or **Settings → Tafsirs**. Importing the same book again replaces the copy already on the device.
-
-- [Import a custom translation](/docs/custom-translation/README.md)
-- [Import a custom tafsir](/docs/custom-tafsir/README.md)
-
-## Credits
-
-- [QuranEnc](https://quranenc.com/en/home)
-- [Tanzil](https://tanzil.net/)
-- [quran.com](https://quran.com/)
-- [qurandb.com](https://qurandb.com)
-- [tarteel.ai](https://tarteel.ai)
-- [quranicaudio.com](https://quranicaudio.com)
-- [everyayah.com](https://everyayah.com/)
-- [qud.dev](https://qud.dev/)
-
-See [this page](/CONTRIBUTORS.md) to know about the contributors.
-
-## Contributing
-
-If you want to contribute, please visit [CONTRIBUTING.md](/CONTRIBUTING.md) to learn the ways to get started.
-
-App translations are hosted at Weblate. If you want to translate the app in your language, you may visit [here](https://hosted.weblate.org/projects/QuranApp)
-
-<a href="https://hosted.weblate.org/projects/QuranApp/#compoments">
-<img src="https://hosted.weblate.org/widgets/QuranApp/-/QuranApp/horizontal-auto.svg" alt="Translation status" />
-</a>
-
-## AI usage
-
-AI tools may be occasionally used for coding assistance, writing tests, and drafting app interface translations. Code is thoroughly reviewed before release, and community improvements to translations are welcome on [Weblate](https://hosted.weblate.org/projects/QuranApp).
-
-## Support the project
-
-If you find QuranApp useful, there are several ways to support it:
-
-- Star the repository on GitHub
-- [Donate](https://donate.alfaazplus.com/) or sponsor via [GitHub Sponsors](https://github.com/sponsors/faisalcodes)
-- Rate and review on [Google Play](https://play.google.com/store/apps/details?id=com.quranapp.android) or wherever you download the app
-- Share QuranApp with others
-
-## License
-
-[![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](/LICENSE)
+| تصفّح السور والأجزاء | الشاشة الرئيسية |
+|:---:|:---:|
+| <img src="screenshots/04-browse.jpg" width="230"> | <img src="screenshots/05-home.jpg" width="230"> |
+| فهرس السور والأجزاء والأحزاب | آية اليوم وسجل القراءة |
 
 </div>
+
+---
+
+## ✨ المميزات
+
+| المجال | ما يقدّمه التطبيق |
+|---|---|
+| 🛡️ **الخصوصية** | بلا إعلانات، بلا مشتريات داخلية، بلا تتبّع أو تحليلات، وبلا جمع بيانات شخصية. لا يطلب أذونات حساسة (الموقع، الكاميرا، جهات الاتصال). |
+| 📙 **الترجمات** | 51 ترجمة في 25 لغة، عرض عدة ترجمات معًا، معاينة الحواشي والآيات المرجعية دون مغادرة الصفحة، وتوفّرها دون إنترنت بعد التحميل. |
+| 🎙️ **التلاوات** | 21 تلاوة و17 مسارًا صوتيًا للترجمة، تكرار مخصّص، تمرير تلقائي يتبع الآية، سرعة تشغيل قابلة للتعديل، وضع Spotlight، وتشغيل في الخلفية. |
+| 📖 **التفسير** | 10 تفاسير في 6 لغات، متاحة دون إنترنت. |
+| 🔤 **كلمة بكلمة** | معاني الكلمات والنطق الصوتي في 14 لغة. |
+| 🎨 **الخطوط** | عدة أنماط للرسم العثماني (Uthmani Hafs، Indopak، KFQPC)، وحجم نص عربي وترجمة قابل للتعديل. |
+| ⚙️ **التنسيق** | قراءة آية بآية، أو تنسيق مصحف بعدد أسطر قابل للتعديل، وتنقّل بالسورة أو الجزء أو الحزب. |
+| 🔍 **البحث** | بحث متقدّم في الترجمات والنص العربي، بحث صوتي، وسجل بحث. |
+| 🔥 **إضافات** | آية اليوم، أدعية القرآن، آيات الحلول، مواضيع قرآنية، مفضّلة مع ملاحظات، مجموعات شخصية، وثيمات فاتحة وداكنة. |
+
+---
+
+## 📲 التثبيت
+
+1. نزّل ملف APK من [صفحة الإصدارات](../../releases/latest).
+2. من إعدادات أندرويد، اسمح بالتنصيب من المصدر الذي فتحت منه الملف (المتصفح أو مدير الملفات).
+3. افتح الملف واتبع خطوات التثبيت.
+
+> **ملاحظة:** هذه نسخة `debug` موقّعة بمفتاح تطوير. إن كانت لديك نسخة أخرى من التطبيق موقّعة بمفتاح مختلف فلن تُثبَّت فوقها، ويلزم إزالة النسخة السابقة أولًا (صدّر مفضّلتك قبل ذلك).
+
+---
+
+## 🛠️ البناء من المصدر
+
+**المتطلبات:** JDK 17 و Android SDK (compileSdk 37)؛ Gradle wrapper مرفق مع المستودع.
+
+```bash
+git clone https://github.com/xosmstfy-hue/QuranApp.git
+cd QuranApp
+
+# مسار الـ SDK
+echo "sdk.dir=$ANDROID_HOME" > local.properties
+
+# نسخة تطوير
+./gradlew :androidApp:assembleDebug
+
+# نسخة إصدار (تحتاج مفتاح توقيع)
+./gradlew :androidApp:assembleRelease
+```
+
+نسخة الإصدار توقّع عبر متغيّرات البيئة: `QURANAPP_KEYSTORE_FILE` و`QURANAPP_KEYSTORE_PASSWORD` و`QURANAPP_KEY_ALIAS` و`QURANAPP_KEY_PASSWORD`.
+الناتج في `androidApp/build/outputs/apk/debug/`.
+
+---
+
+## 🗂️ بنية المشروع
+
+```text
+androidApp/   وحدة تطبيق أندرويد: نقطة الدخول، الموارد، التنقّل
+shared/       منطق العمل، قاعدة البيانات، موارد Compose Multiplatform، الترجمات المضمّنة
+buildSrc/     إعدادات البناء المشتركة بين الوحدات
+inventory/    بيانات المصادر (ترجمات، تفاسير، خطوط) وأدوات توليدها
+fastlane/     بيانات المتجر: الأوصاف، اللقطات، الرسوم الترويجية
+gradle/       Gradle wrapper وكتالوج الإصدارات
+docs/         وثائق المشروع
+scripts/      سكربتات مساعدة
+apk/          نسخة APK جاهزة للتثبيت + بصمة التحقق
+screenshots/  لقطات الشاشة المستخدمة في هذا الملف
+promo/        مواد النشر: بوستر ونصوص منشورات
+```
+
+---
+
+## ❓ أسئلة شائعة
+
+<details>
+<summary><b>هل التطبيق مجاني؟</b></summary>
+
+نعم، مجاني بالكامل بلا إعلانات ولا مشتريات داخلية.
+</details>
+
+<details>
+<summary><b>هل يحتاج إنترنت؟</b></summary>
+
+لا بعد تحميل الترجمات والتلاوات والتفاسير المطلوبة؛ تُحفظ على الجهاز وتعمل دون اتصال.
+</details>
+
+<details>
+<summary><b>لماذا APK وليس من متجر Google Play؟</b></summary>
+
+لأن النسخة المنشورة هنا نسخة تطوير (`debug`) مخصّصة للتجربة والتثبيت المباشر. للحصول على نسخة المتجر الرسمية استخدم متجر التطبيقات.
+</details>
+
+<details>
+<summary><b>هل يمكن تثبيتها بجانب النسخة الرسمية؟</b></summary>
+
+نعم، معرّف الحزمة مختلف (`com.quranapp.android.debug`)، لذا يمكن أن تتواجد النسختان معًا.
+</details>
+
+---
+
+## 📄 الترخيص والحقوق
+
+الكود المصدري في هذا المستودع منشور بموجب رخصة **[GPL-3.0](LICENSE)**، وهو كود مشروع QuranApp مفتوح المصدر، وحقوقه محفوظة لمطوّريه كما هو مثبت في ملف الترخيص وترويسات الملفات. إعادة التوزيع والتعديل مسموحة بشرط الالتزام بشروط الرخصة، ومنها الإبقاء على إشعارات حقوق النشر وإتاحة الكود المصدري.
+
+للمساهمة في الكود نفسه، المستودع الأصلي للمشروع هو المكان الطبيعي لذلك.
