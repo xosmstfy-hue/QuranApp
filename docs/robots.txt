@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://xosmstfy-hue.github.io/QuranApp/sitemap.xml

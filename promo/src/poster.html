@@ -1,0 +1,149 @@
+<!-- SPDX-License-Identifier: GPL-3.0-only -->
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>QuranApp poster</title>
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { width:1200px; height:1500px; }
+  body {
+    position:relative; overflow:hidden;
+    background:
+      radial-gradient(900px 620px at 50% 26%, rgba(46, 143, 108, .38), transparent 70%),
+      radial-gradient(700px 500px at 12% 92%, rgba(212, 169, 60, .12), transparent 70%),
+      linear-gradient(165deg, #0c3a2b 0%, #072019 46%, #05170f 100%);
+    font-family: Cairo, Manrope, sans-serif;
+    color:#f4f1e6;
+  }
+  .pattern {
+    position:absolute; inset:0; opacity:.10; mix-blend-mode:screen;
+    background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'><g fill='none' stroke='%23e9c46a' stroke-width='1.1'><path d='M60 6 74 20 94 20 94 40 108 54 94 68 94 88 74 88 60 102 46 88 26 88 26 68 12 54 26 40 26 20 46 20Z'/><circle cx='60' cy='54' r='17'/></g></svg>");
+    background-size:120px 120px;
+  }
+  .vignette {
+    position:absolute; inset:0;
+    background:radial-gradient(120% 80% at 50% 40%, transparent 55%, rgba(0,0,0,.55) 100%);
+  }
+  .hairline { position:absolute; left:70px; right:70px; height:1px; background:linear-gradient(90deg,transparent,rgba(233,196,106,.45),transparent); }
+  .frame { position:absolute; inset:26px; border:1px solid rgba(233,196,106,.28); border-radius:26px; pointer-events:none; z-index:7; }
+  .frame::before, .frame::after { content:""; position:absolute; width:56px; height:56px; border:2px solid rgba(233,196,106,.55); }
+  .frame::before { top:-1px; left:-1px; border-right:0; border-bottom:0; border-top-left-radius:26px; }
+  .frame::after { bottom:-1px; right:-1px; border-left:0; border-top:0; border-bottom-right-radius:26px; }
+
+  header { position:absolute; top:62px; left:0; right:0; text-align:center; z-index:5; }
+  .brand { display:inline-flex; align-items:center; gap:18px; }
+  .icon-ring {
+    width:92px; height:92px; border-radius:26px; padding:6px;
+    background:linear-gradient(150deg, rgba(233,196,106,.9), rgba(233,196,106,.15));
+    box-shadow:0 18px 40px rgba(0,0,0,.45), inset 0 0 0 1px rgba(255,255,255,.25);
+    display:flex; align-items:center; justify-content:center;
+  }
+  .icon-ring img { width:100%; height:100%; border-radius:21px; object-fit:cover; }
+  .wordmark { font-family:Manrope, sans-serif; font-weight:800; font-size:56px; letter-spacing:-1.6px; color:#fbf8ee; }
+  .wordmark span { color:#e9c46a; }
+
+  h1 {
+    margin-top:20px; padding-bottom:10px;
+    font-family:Amiri, serif; font-weight:700; font-size:100px; line-height:1.24;
+    background:linear-gradient(180deg,#fdf6df 8%, #eccd7c 55%, #c99a2e 100%);
+    -webkit-background-clip:text; background-clip:text; color:transparent;
+    filter:drop-shadow(0 6px 18px rgba(0,0,0,.45));
+  }
+  .sub { margin-top:2px; font-size:31px; font-weight:600; color:rgba(244,241,230,.78); letter-spacing:.2px; }
+  .sub b { color:#e9c46a; font-weight:800; }
+
+  .stage { position:absolute; top:402px; left:0; right:0; height:740px; z-index:3; }
+  .stage::before {
+    content:""; position:absolute; left:50%; top:230px; width:900px; height:620px; margin-left:-450px;
+    background:radial-gradient(closest-side, rgba(233,196,106,.16), transparent 75%); filter:blur(6px); z-index:0;
+  }
+  .scrim {
+    position:absolute; left:0; right:0; top:860px; height:640px; z-index:4; pointer-events:none;
+    background:linear-gradient(to bottom, rgba(5,23,15,0) 0%, rgba(5,23,15,.55) 26%, rgba(5,23,15,.94) 52%, #05170f 78%);
+  }
+  .phone {
+    position:absolute; border-radius:44px; overflow:hidden;
+    box-shadow:0 50px 90px rgba(0,0,0,.62), 0 0 0 1px rgba(233,196,106,.30);
+    -webkit-mask-image:linear-gradient(to bottom, #000 54%, rgba(0,0,0,0) 86%);
+            mask-image:linear-gradient(to bottom, #000 54%, rgba(0,0,0,0) 86%);
+    background:#0a0f0c;
+  }
+  .phone img { display:block; width:100%; height:auto; }
+  .p-left  { width:318px; left:62px;  top:112px; transform:rotate(-8deg); opacity:.92; }
+  .p-right { width:318px; right:62px; top:112px; transform:rotate(8deg);  opacity:.92; }
+  .p-mid   { width:392px; left:50%; margin-left:-196px; top:2px; z-index:4;
+             box-shadow:0 60px 110px rgba(0,0,0,.72), 0 0 0 1px rgba(233,196,106,.45); }
+
+  .chips { position:absolute; top:1046px; left:0; right:0; display:flex; justify-content:center; gap:14px; z-index:6; }
+  .chip {
+    display:inline-flex; align-items:center; gap:10px;
+    padding:12px 22px; border-radius:999px; font-size:27px; font-weight:600;
+    color:#f6efdc; background:rgba(255,255,255,.07);
+    border:1px solid rgba(233,196,106,.34); backdrop-filter:blur(6px);
+  }
+  .chip svg { width:26px; height:26px; stroke:#e9c46a; fill:none; stroke-width:1.8; stroke-linecap:round; stroke-linejoin:round; }
+
+  .cta {
+    position:absolute; top:1124px; left:210px; right:210px; z-index:6;
+    border-radius:30px; padding:26px 34px 24px; text-align:center;
+    background:linear-gradient(135deg,#f7e0a6 0%, #e6c06a 45%, #cfa340 100%);
+    box-shadow:0 26px 60px rgba(0,0,0,.5), inset 0 1px 0 rgba(255,255,255,.6);
+    color:#10251b;
+  }
+  .cta .title { font-size:44px; font-weight:800; letter-spacing:-.5px; }
+  .cta .url {
+    margin-top:10px; font-family:Manrope, monospace; font-weight:800; font-size:25px;
+    direction:ltr; letter-spacing:-.2px; color:#14291e;
+  }
+  .cta .meta { margin-top:8px; font-size:22px; font-weight:600; color:rgba(16,37,27,.72); direction:ltr; }
+
+  .foot {
+    position:absolute; bottom:46px; left:0; right:0; text-align:center;
+    font-size:24px; font-weight:600; color:rgba(244,241,230,.55); z-index:6;
+    display:flex; justify-content:center; gap:26px; align-items:center;
+  }
+  .foot .dot { width:6px; height:6px; border-radius:50%; background:#e9c46a; opacity:.7; }
+  .foot .en { direction:ltr; font-family:Manrope, sans-serif; font-weight:600; }
+</style>
+</head>
+<body>
+  <div class="pattern"></div>
+  <div class="frame"></div>
+  <div class="vignette"></div>
+
+  <header>
+    <div class="brand">
+      <div class="icon-ring"><img src="icon.png" alt="QuranApp"></div>
+      <div class="wordmark">Quran<span>App</span></div>
+    </div>
+    <h1>القرآن الكريم بين يديك</h1>
+    <div class="sub">اقرأ · استمع · تدبّر &nbsp;—&nbsp; <b>بلا إعلانات ولا تتبّع</b></div>
+  </header>
+
+  <div class="scrim"></div>
+  <div class="stage">
+    <div class="phone p-left"><img src="shots/translations.png" alt=""></div>
+    <div class="phone p-right"><img src="shots/audio.png" alt=""></div>
+    <div class="phone p-mid"><img src="shots/mushaf.png" alt=""></div>
+  </div>
+
+  <div class="chips">
+    <div class="chip"><svg viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H19v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 5.5v15"/></svg>٥١ ترجمة</div>
+    <div class="chip"><svg viewBox="0 0 24 24"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="2.5" y="13" width="4" height="7" rx="1.6"/><rect x="17.5" y="13" width="4" height="7" rx="1.6"/></svg>٢١ تلاوة</div>
+    <div class="chip"><svg viewBox="0 0 24 24"><path d="M4 4h9a3 3 0 0 1 3 3v13H7a3 3 0 0 1-3-3z"/><path d="M16 7h4v13h-4"/></svg>١٠ تفاسير</div>
+    <div class="chip"><svg viewBox="0 0 24 24"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>يعمل دون إنترنت</div>
+  </div>
+
+  <div class="cta">
+    <div class="title">حمّل التطبيق الآن</div>
+    <div class="url">github.com/xosmstfy-hue/QuranApp</div>
+    <div class="meta">APK · 55.8 MB · Android 7.0+ · v2026.11.16.1</div>
+  </div>
+
+  <div class="foot">
+    <span>مفتوح المصدر</span><span class="dot"></span><span>مجاني بالكامل</span><span class="dot"></span><span class="en">GPL-3.0</span>
+  </div>
+</body>
+</html>

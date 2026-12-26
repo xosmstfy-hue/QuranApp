@@ -1,0 +1,52 @@
+<!-- SPDX-License-Identifier: GPL-3.0-only -->
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{width:1200px;height:630px;overflow:hidden;
+    background:
+      radial-gradient(700px 500px at 78% 8%, rgba(46,143,108,.55), transparent 70%),
+      radial-gradient(600px 420px at 8% 96%, rgba(233,196,106,.14), transparent 70%),
+      linear-gradient(160deg,#0c3a2b,#05170f 65%);
+    color:#f4f1e6;font-family:'Cairo',sans-serif;
+    display:grid;grid-template-columns:1fr 470px;align-items:center;
+    padding:0 60px;gap:24px}
+  .frame{position:absolute;inset:16px;border:1px solid rgba(233,196,106,.35);border-radius:22px;pointer-events:none}
+  .brand{display:flex;align-items:center;gap:14px;font-family:'Manrope',sans-serif;font-weight:800;font-size:34px}
+  .brand img{width:56px;height:56px;border-radius:14px}
+  .brand em{color:#e9c46a;font-style:normal}
+  h1{font-family:'Amiri',serif;font-weight:700;font-size:76px;line-height:1.18;margin-top:22px;
+    background:linear-gradient(180deg,#fdf6df,#eccd7c 58%,#c99a2e);
+    -webkit-background-clip:text;background-clip:text;color:transparent}
+  .sub{font-size:25px;color:rgba(244,241,230,.8);margin-top:16px;max-width:19ch;line-height:1.6}
+  .chips{display:flex;gap:10px;margin-top:24px;flex-wrap:wrap}
+  .chips span{font-size:17px;padding:7px 16px;border-radius:999px;
+    border:1px solid rgba(233,196,106,.42);color:#f0dcae;background:rgba(233,196,106,.07)}
+  .url{margin-top:24px;font-family:'Manrope',sans-serif;font-weight:600;font-size:19px;
+    color:rgba(244,241,230,.62);direction:ltr;text-align:left}
+  .stage{position:relative;height:100%}
+  .phone{position:absolute;border-radius:26px;overflow:hidden;
+    box-shadow:0 40px 70px rgba(0,0,0,.65),0 0 0 1px rgba(233,196,106,.4)}
+  .phone img{display:block;width:100%}
+  .p1{width:236px;right:150px;top:34px;transform:rotate(-6deg);z-index:1}
+  .p2{width:236px;right:0;top:78px;transform:rotate(5deg);z-index:2}
+</style>
+</head>
+<body>
+<div class="frame"></div>
+<div>
+  <div class="brand"><img src="icon.png" alt=""><span dir="ltr">Quran<em>App</em></span></div>
+  <h1>القرآن الكريم<br>بين يديك</h1>
+  <p class="sub">قراءة · استماع · تدبّر — بلا إعلانات ويعمل دون إنترنت</p>
+  <div class="chips"><span>٥١ ترجمة</span><span>٢١ تلاوة</span><span>١٠ تفاسير</span><span dir="ltr">Android 7+</span></div>
+  <div class="url">xosmstfy-hue.github.io/QuranApp</div>
+</div>
+<div class="stage">
+  <div class="phone p1"><img src="shots/mushaf.png" alt=""></div>
+  <div class="phone p2"><img src="shots/audio.png" alt=""></div>
+</div>
+</body>
+</html>
