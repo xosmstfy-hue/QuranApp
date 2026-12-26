@@ -1,0 +1,1 @@
+6596d21ec16ca4fede8bc481cc3a1796371aef0886faa2e76461cd117e375610  apk/QuranApp-2026.11.16.1-debug.apk
