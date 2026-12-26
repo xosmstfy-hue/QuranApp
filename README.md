@@ -14,7 +14,7 @@
 [![Android](https://img.shields.io/badge/Android-7.0%2B-3ddc84?style=flat-square&logo=android&logoColor=white)](#-التثبيت)
 [![Kotlin](https://img.shields.io/badge/Kotlin-Compose-7f52ff?style=flat-square&logo=kotlin&logoColor=white)](#-البناء-من-المصدر)
 
-**[🌐 صفحة التحميل](https://xosmstfy-hue.github.io/QuranApp/)** &nbsp;·&nbsp; **[⬇️ تحميل APK](../../releases/latest)** &nbsp;·&nbsp; [لقطات الشاشة](#-لقطات-الشاشة) &nbsp;·&nbsp; [المميزات](#-المميزات) &nbsp;·&nbsp; [البناء من المصدر](#-البناء-من-المصدر) &nbsp;·&nbsp; [الترخيص](#-الترخيص-والحقوق)
+**[🌐 صفحة التحميل](https://xosmstfy-hue.github.io/QuranApp/)** &nbsp;·&nbsp; **[⬇️ تحميل APK](../../releases/latest)** &nbsp;·&nbsp; [English](README.en.md) &nbsp;·&nbsp; [لقطات الشاشة](#-لقطات-الشاشة) &nbsp;·&nbsp; [المميزات](#-المميزات) &nbsp;·&nbsp; [البناء من المصدر](#-البناء-من-المصدر) &nbsp;·&nbsp; [الترخيص](#-الترخيص-والحقوق)
 
 </div>
 
