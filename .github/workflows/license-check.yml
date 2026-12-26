@@ -1,0 +1,30 @@
+name: License check
+
+on:
+  push:
+    paths: ["LICENSE", "NOTICE.md", "docs/license-ar.md", "README.md"]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: LICENSE is the official GPL-3.0 text
+        run: |
+          set -e
+          test -s LICENSE
+          grep -q "GNU GENERAL PUBLIC LICENSE" LICENSE
+          grep -q "Version 3, 29 June 2007" LICENSE
+          grep -q "END OF TERMS AND CONDITIONS" LICENSE
+          echo "LICENSE ok: $(wc -l < LICENSE) lines"
+      - name: Attribution and notice files present
+        run: |
+          set -e
+          test -s NOTICE.md && echo "NOTICE.md ok"
+          test -s docs/license-ar.md && echo "docs/license-ar.md ok"
+          grep -q "GPL-3.0" README.md && echo "README license section ok"
